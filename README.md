@@ -4,7 +4,7 @@ Code accompanying the manuscript:
 
 **Distributional Sensitivity of Slack-Based Fragility Measures in Weighted Bipartite Networks**
 
-This repository contains code for the revised Monte Carlo experiments, simulation tables and figures, two robustness checks, and the empirical BACI 2023 analysis.
+This repository contains code for the revised Monte Carlo experiments, simulation tables and figures, two robustness checks, and the empirical BACI 2023 analysis. Paper: https://doi.org/10.1016/j.physa.2026.132377
 
 ## Repository contents
 
